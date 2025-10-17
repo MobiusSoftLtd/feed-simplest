@@ -1,0 +1,26 @@
+[
+  {
+    "name": "EURUSD",
+    "digits": 4,
+    "ask": 1.0979,
+    "bid": 1.0977
+  },
+  {
+    "name": "EURJPY",
+    "digits": 3,
+    "ask": 136.130,
+    "bid": 136.114
+  },
+  {
+    "name": "AUDJPY",
+    "digits": 3,
+    "ask": 93.252,
+    "bid": 93.239
+  },
+  {
+    "name": "EURCAD",
+    "digits": 5,
+    "ask": 1.37043,
+    "bid": 1.37010
+  }
+]
